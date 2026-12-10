@@ -24,7 +24,11 @@
             </intent-filter>
         </activity>
         <activity
+
             android:name=".ui.ModeleActivity"
+
+            android:name=".ui.HistoriqueActivity"
+
             android:exported="false"
             android:parentActivityName=".ui.MainActivity" />
     </application>
