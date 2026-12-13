@@ -28,4 +28,26 @@
     <string name="conseil_spam">Ne cliquez sur aucun lien et ne répondez pas. Supprimez ce message.</string>
     <string name="conseil_fiable">Ce message semble légitime, restez tout de même prudent.</string>
     <string name="presse_papiers_vide">Le presse-papiers est vide.</string>
+    <!-- Écran À propos du modèle -->
+    <string name="menu_modele">À propos du modèle</string>
+    <string name="titre_modele">À propos du modèle</string>
+    <string name="section_performances">Performances</string>
+    <string name="section_donnees">Données</string>
+    <string name="source_dataset">Source : SMS Spam Collection (Almeida &amp; Hidalgo, 2011)</string>
+    <!-- Écran À propos du modèle : métriques -->
+    <string name="date_format">Entraîné le %1$s</string>
+    <string name="nb_entrainement_format">%1$s messages d\'entraînement</string>
+    <string name="nb_test_format">%1$s messages de test</string>
+
+    <string name="metrique_exactitude">Exactitude</string>
+    <string name="aide_exactitude">Part des messages correctement classés, spam ou normaux.</string>
+
+    <string name="metrique_precision">Précision (spam)</string>
+    <string name="aide_precision">Quand le modèle dit « spam », il a raison dans cette proportion.</string>
+
+    <string name="metrique_rappel">Rappel (spam)</string>
+    <string name="aide_rappel">Part des vrais spams que le modèle détecte. C\'est la mesure clé : un spam manqué est l\'erreur la plus grave.</string>
+
+    <string name="metrique_f1">Score F1</string>
+    <string name="aide_f1">Compromis entre précision et rappel.</string>
 </resources>

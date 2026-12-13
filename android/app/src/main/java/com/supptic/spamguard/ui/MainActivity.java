@@ -48,21 +48,16 @@ public class MainActivity extends AppCompatActivity {
         // Menu de la barre (entrées ajoutées aux étapes 5 et 6)
         MaterialToolbar toolbar = findViewById(R.id.toolbar);
         toolbar.setOnMenuItemClickListener(item -> {
-
             if (item.getItemId() == R.id.action_modele) {
                 startActivity(new Intent(this, ModeleActivity.class));
-
+                return true;
+            }
             if (item.getItemId() == R.id.action_historique) {
                 startActivity(new Intent(this, HistoriqueActivity.class));
-
                 return true;
             }
             return false;
         });
- feature/android-modele
-
-
- develop
         // Bouton Coller
         findViewById(R.id.btnColler).setOnClickListener(v -> collerDepuisPressePapiers());
 
@@ -130,7 +125,7 @@ public class MainActivity extends AppCompatActivity {
         tvVerdict.setText(spam ? R.string.verdict_spam : R.string.verdict_fiable);
         tvVerdict.setTextColor(couleur);
         ((TextView) findViewById(R.id.tvConfiance))
-                .setText(getString(R.string.confiance_format, r.getConfiance()));
+                .setText("Confiance : " + r.getConfiance() + " %");
         ((TextView) findViewById(R.id.tvConseil))
                 .setText(spam ? R.string.conseil_spam : R.string.conseil_fiable);
 
